@@ -1,0 +1,25 @@
+.animated-gradient-text {
+  display: inline-block;
+  position: relative;
+}
+
+.animated-gradient-text .text-content {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline;
+}
+
+.animated-gradient-text.with-border {
+  display: inline-block;
+  padding: 0.35em 0.6em;
+  border-radius: 12px;
+}
+
+.animated-gradient-text .gradient-overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0.15;
+}
